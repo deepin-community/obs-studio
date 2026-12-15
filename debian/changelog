@@ -1,3 +1,9 @@
+obs-studio (30.2.3+dfsg-3deepin2) unstable; urgency=medium
+
+  * Bump version to 30.2.3+dfsg-3deepin2
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:36:09 +0800
+
 obs-studio (30.2.3+dfsg-3deepin1) unstable; urgency=medium
 
   * revert t64.
